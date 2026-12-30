@@ -51,7 +51,28 @@ footer{background:#0c0c0e;color:#b9b9c4;padding:36px var(--p) 48px;font-size:14p
 <form id="ask" novalidate><div class="f"><label for="q-org">기관명 <i>필수</i></label><input id="q-org" name="org" maxlength="60" autocomplete="organization" required></div><div class="f"><label for="q-kind">기관 종류</label><select id="q-kind" name="kind"><option>병의원</option><option>약국</option><option>의약품 도매</option><option>제약사</option><option>기타</option></select></div><div class="f"><label for="q-who">담당자 성함 <i>필수</i></label><input id="q-who" name="who" maxlength="40" autocomplete="name" required></div><div class="f"><label for="q-tel">연락처 <i>필수</i></label><input id="q-tel" name="tel" type="tel" inputmode="tel" maxlength="20" autocomplete="tel" required></div><div class="f"><label for="q-mail">이메일</label><input id="q-mail" name="mail" type="email" inputmode="email" maxlength="100" autocomplete="email"></div><div class="f"><label for="q-area">납품 지역</label><input id="q-area" name="area" maxlength="60" placeholder="예: 수원시 장안구"></div><div class="f w"><label for="q-msg">필요한 품목과 수량</label><textarea id="q-msg" name="msg" rows="5" maxlength="1100" placeholder="품목명, 규격, 월 예상 사용량, 냉장 여부"></textarea></div><input class="hp" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
 <div class="w agree"><label><input type="checkbox" name="ok"> <span>개인정보 수집과 이용에 동의합니다 <i>필수</i></span></label><p>수집 항목: 기관명, 기관 종류, 성함, 연락처, 이메일, 납품 지역, 문의 내용. 목적: 거래 문의 답변. 보관: 접수일부터 1년 뒤 삭제. 전송과 보관에 Google 서비스를 사용합니다. 동의하지 않으셔도 되며, 그때는 전화로 문의해 주세요. 환자 정보는 적지 마세요.</p></div>
 <div class="w"><button type="submit" id="send">거래 문의 보내기</button><p id="res2" class="rs" role="status"></p><button type="button" id="copy" hidden>적은 내용 복사</button></div></form></div></section></main>
-<footer><nav aria-label="파이헬스케어 사이트"><a href="https://www.doctoreye.co.kr">회사 소개</a><a href="https://www.piehealthcare.si">닥터아이 X-EYE</a><a href="https://www.piehealthcare.ai.kr">기술연구</a></nav><p>파이헬스케어(주) · 대표이사 이영규 · 사업자등록번호 <span style="white-space:nowrap">124-87-49047</span> · 경기도 수원시 장안구 수성로 343</p></footer>
+<!-- 파이헬스케어 의약품AI비서 버튼/배너 (www.piehealthcare.site 붙여넣기용) -->
+<!-- 주의: 거래처·단가·재고 데이터 없음. 실제 주문 화면은 비밀번호로 보호된 https://order.piehealthcare.site 로 연결됩니다. -->
+<section id="pie-ai-voice-order" style="max-width:720px;margin:24px auto;padding:20px 24px;border:1px solid #e2e8f0;border-radius:16px;background:#f8fafc;font-family:-apple-system,BlinkMacSystemFont,'Noto Sans KR','Segoe UI',sans-serif;color:#0f172a;box-sizing:border-box;">
+  <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;">
+    <div style="min-width:220px;flex:1;">
+      <div style="font-size:12px;font-weight:700;color:#2563eb;letter-spacing:0.04em;margin-bottom:4px;">PIE HEALTHCARE</div>
+      <div style="font-size:19px;font-weight:800;line-height:1.35;margin-bottom:4px;">파이헬스케어 의약품AI비서</div>
+      <div style="font-size:14px;color:#475569;line-height:1.5;">
+        AI비서가 전화받습니다.<br>
+        주문 전용 번호: <strong style="color:#0f172a;">070-5278-0136</strong>
+      </div>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;">
+      <a href="tel:07052780136" style="display:inline-flex;align-items:center;justify-content:center;padding:11px 16px;border-radius:10px;border:1px solid #cbd5e1;background:#ffffff;color:#0f172a;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap;">
+        전화 걸기
+      </a>
+      <a href="https://order.piehealthcare.site" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;justify-content:center;padding:11px 18px;border-radius:10px;background:#2563eb;color:#ffffff;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap;">
+        거래처 주문 화면
+      </a>
+    </div>
+  </div>
+</section><footer><nav aria-label="파이헬스케어 사이트"><a href="https://www.doctoreye.co.kr">회사 소개</a><a href="https://www.piehealthcare.si">닥터아이 X-EYE</a><a href="https://www.piehealthcare.ai.kr">기술연구</a></nav><p>파이헬스케어(주) · 대표이사 이영규 · 사업자등록번호 <span style="white-space:nowrap">124-87-49047</span> · 경기도 수원시 장안구 수성로 343</p></footer>
 <script src="three.min.js"></script><script>
 /* 캡슐 무대: 수천 개의 캡슐이 큰 알약, 상자, 창고, 온도, 로트, 트럭, 병의원으로 변한다 */
 (()=>{const st=document.getElementById('stage'),dive=document.getElementById('dive'),cv=document.getElementById('cv'),T=window.THREE,calm=matchMedia('(prefers-reduced-motion:reduce)').matches,head=document.querySelector('header'),css=dive.style,last=6;
